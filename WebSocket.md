@@ -1,6 +1,6 @@
 Production: `wss://gateway.foxogram.su`
-Development: `wss://gateway.dev.foxogram.su`
 
+Development: `wss://gateway.dev.foxogram.su`
 
 Request message structure:
 ```json
