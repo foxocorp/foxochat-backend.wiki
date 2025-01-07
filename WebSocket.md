@@ -28,10 +28,18 @@ OK:
 Message:
 ```json
 {
-    "op": 10,
+    "op": 40,
     "recipients": [],
     "data": {
         // Message DTO
     }
+}
+```
+
+Error:
+```json
+{
+    "op": 90,
+    "m": "You need to authorize first"
 }
 ```
