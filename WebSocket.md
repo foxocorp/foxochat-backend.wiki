@@ -32,7 +32,7 @@ Message:
 ```json
 {
     "op": 40,
-    "recipients": [],
+    "recipients": [], // optional
     "data": {
         // Message DTO
     }
