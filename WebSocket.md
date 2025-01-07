@@ -20,6 +20,8 @@ Authentication request:
 }
 ```
 
+DTOs:
+
 OK:
 ```json
 {
