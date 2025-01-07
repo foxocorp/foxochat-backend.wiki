@@ -28,10 +28,10 @@ OK:
 Message:
 ```json
 {
-	"op": 10,
-	"recipients": [],
-	"data": {
-		// Message DTO
-	}
+    "op": 10,
+    "recipients": [],
+    "data": {
+        // Message DTO
+    }
 }
 ```
