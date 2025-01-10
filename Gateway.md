@@ -2,7 +2,7 @@ Production: `wss://gateway.foxogram.su`
 
 Development: `wss://gateway.dev.foxogram.su`
 
-# Opcodes
+# Opcodes (`op`)
 
 - `0` - Dispatch
 - `1` - Identify
@@ -10,7 +10,7 @@ Development: `wss://gateway.dev.foxogram.su`
 - `3` - Heartbeat
 - `4` - Heartbeat ack
 
-# Events
+# Events (`t`)
 
 - `MESSAGE_CREATE`
 - `MESSAGE_UPDATE`
