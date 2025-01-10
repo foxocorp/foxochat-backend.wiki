@@ -8,7 +8,7 @@ Development: `wss://gateway.dev.foxogram.su`
 - `1` - Identify
 - `2` - Hello
 - `3` - Heartbeat
-- `4` - Heartbeat ack
+- `4` - Heartbeat ACK
 
 # Events (`t`)
 
