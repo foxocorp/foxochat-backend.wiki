@@ -2,6 +2,26 @@ Production: `wss://gateway.foxogram.su`
 
 Development: `wss://gateway.dev.foxogram.su`
 
+# Opcodes
+
+- `0` - Dispatch
+- `1` - Identify
+- `2` - Hello
+- `3` - Heartbeat
+- `4` - Heartbeat ack
+
+# Events
+
+- `MESSAGE_CREATE`
+- `MESSAGE_UPDATE`
+- `MESSAGE_DELETE`
+- `CHANNEL_UPDATE`
+- `CHANNEL_DELETE`
+- `MEMBER_ADD`
+- `MEMBER_REMOVE`
+- `MEMBER_UPDATE`
+
+# Examples
 Request message structure:
 ```json
 {
