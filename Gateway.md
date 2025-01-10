@@ -10,7 +10,7 @@ Request message structure:
 }
 ```
 
-Authentication request:
+Identify request:
 ```json
 {
     "op": 0,
@@ -22,29 +22,22 @@ Authentication request:
 
 DTOs:
 
-OK:
+Hello:
 ```json
 {
     "op": 1,
-    "ok": true
+    "heartbeat_interval": 30000
 }
 ```
 
 Message:
 ```json
 {
-    "op": 40,
-    "recipients": [], // optional
-    "data": {
+    "op": 0,
+    "d": {
         // Message DTO
-    }
-}
-```
-
-Error:
-```json
-{
-    "op": 90,
-    "m": "You need to authorize first"
+    },
+    "s": 0,
+    "t": "MESSAGE_CREATE"
 }
 ```
