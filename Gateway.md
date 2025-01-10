@@ -15,6 +15,7 @@ Development: `wss://gateway.dev.foxogram.su`
 - `MESSAGE_CREATE`
 - `MESSAGE_UPDATE`
 - `MESSAGE_DELETE`
+- `CHANNEL_CREATE`
 - `CHANNEL_UPDATE`
 - `CHANNEL_DELETE`
 - `MEMBER_ADD`
