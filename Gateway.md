@@ -34,7 +34,7 @@ Request message structure:
 Identify request:
 ```json
 {
-    "op": 0,
+    "op": 1,
     "d": {
         "token": ""
     }
@@ -46,7 +46,7 @@ DTOs:
 Hello:
 ```json
 {
-    "op": 1,
+    "op": 2,
     "heartbeat_interval": 30000
 }
 ```
