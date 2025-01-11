@@ -27,15 +27,16 @@ Development: `wss://gateway.dev.foxogram.su`
 - `4001` - Unauthorized 
 - `4002` - Heartbeat Timeout
 
-# Examples
+# Message structure
 
-Request message structure:
-```json
-{
-    "op": 0,
-    "d": {} 
-}
-```
+| Field | Description     |
+|-------|-----------------|
+| op    | Opcode          |
+| d     | Data            |
+| s     | Sequence number |
+| t     | Event name      |
+
+# Examples
 
 Identify request:
 ```json
