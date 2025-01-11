@@ -22,7 +22,13 @@ Development: `wss://gateway.dev.foxogram.su`
 - `MEMBER_REMOVE`
 - `MEMBER_UPDATE`
 
+# Error codes
+
+- `4001` - Unauthorized 
+- `4002` - Heartbeat Timeout
+
 # Examples
+
 Request message structure:
 ```json
 {
