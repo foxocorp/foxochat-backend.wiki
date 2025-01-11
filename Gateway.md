@@ -75,7 +75,7 @@ Development: `wss://gateway.dev.foxogram.su`
 {
     "op": 2,
     "d": {
-        "heartbeat_interval": 30000
+        "heartbeatInterval": 30000
     }
 }
 ```
