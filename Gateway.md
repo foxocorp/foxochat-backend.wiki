@@ -87,7 +87,7 @@ Development: `wss://gateway.dev.foxogram.su`
 {
     "op": 0,
     "d": {
-        // Message DTO
+        // Message object see in docs.foxogram.su
     },
     "s": 0,
     "t": "MESSAGE_CREATE"
