@@ -33,12 +33,32 @@ Development: `wss://gateway.dev.foxogram.su`
 |-------|-----------------|
 | op    | Opcode          |
 | d     | Data            |
-| s     | Sequence number |
-| t     | Event name      |
+| s?    | Sequence number |
+| t?    | Event name      |
 
-# Examples
+`s` and `t` are null when `op` is not `0` (Dispatch)
 
-Identify request:
+**Send**
+```json
+{
+    "op": 2,
+    "d": {}
+}
+```
+
+**Receive**
+```json
+{
+    "op": 0,
+    "d": {},
+    "s": 42,
+    "t": "EVENT_NAME"
+}
+```
+
+# Send events
+
+**Identify**
 ```json
 {
     "op": 1,
@@ -48,17 +68,21 @@ Identify request:
 }
 ```
 
-DTOs:
+# Receive events
 
-Hello:
+**Hello**
 ```json
 {
     "op": 2,
-    "heartbeat_interval": 30000
+    "d": {
+        "heartbeat_interval": 30000
+    }
 }
 ```
 
-Message:
+# Dispatch events
+
+**Message create**
 ```json
 {
     "op": 0,
