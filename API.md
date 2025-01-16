@@ -1,1 +1,0 @@
-API Documentation here: https://docs.foxogram.su/
